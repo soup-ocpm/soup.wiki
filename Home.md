@@ -1,4 +1,3 @@
-Welcome to the soup wiki!
 # 🥣 Soup – Event Knowledge Graph Tool
 
 **Soup** is a WebApp that allows users to create an **Event Knowledge Graph (EKG)** from an event log saved in a `.csv` file. It guides users through building the EKG to enable **object-centric process mining analysis**.
@@ -6,7 +5,7 @@ Welcome to the soup wiki!
 ---
 
 ## Wiki Sections
-- [Getting Started](Getting-Started.md)
-- [User Guide](User-Guide.md)
-- [Additional Features](Additional-Features.md)
-- [Video Guide](Video-Guide.md)
+- [Getting Started](https://github.com/soup-ocpm/soup/wiki/Getting-Started)
+- [User Guide](https://github.com/soup-ocpm/soup/wiki/User-Guide)
+- [Additional Features](https://github.com/soup-ocpm/soup/wiki/Additional-Features)
+- [Video Guide](https://github.com/soup-ocpm/soup/wiki/Video-Guide)
