@@ -1,0 +1,5 @@
+- [Home](https://github.com/soup-ocpm/soup/wiki/Home)
+- [Getting Started](https://github.com/soup-ocpm/soup/wiki/Getting-Started)
+- [User Guide](https://github.com/soup-ocpm/soup/wiki/User-Guide)
+- [Additional Features](https://github.com/soup-ocpm/soup/wiki/Additional-Features)
+- [Video Guide](https://github.com/soup-ocpm/soup/wiki/Video-Guide)
