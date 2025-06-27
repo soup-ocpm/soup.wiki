@@ -53,21 +53,21 @@ After defining aggregation properties:
         </td>
     </tr>
     <tr>
-        <td> <img src="./img/card-data.png" alt="View Graph" width="400" /> </td>
+        <td> <img src="./img/ekg.png" alt="View Graph" width="2400" /> </td>
         <td> <strong>View and Manipulate Graph</strong><br> 
         The sidebar enables users to interactively explore the generated EKG through intuitive navigation tools. 
         Available operations include zooming, panning, expanding nodes, and traversing edges. Users can search for specific nodes or relationships,
         customize the graph’s appearance, and export it in SVG or JSON formats. </td>
     </tr>
     <tr>
-        <td> <img src="./img/agg-ekg.png" alt="Aggregate Graph" width="400" /> </td>
+        <td> <img src="./img/agg-ekg.png" alt="Aggregate Graph" width="2400" /> </td>
         <td> <strong>Aggregate Graph</strong><br> 
         SOUP enables users to aggregate nodes into higher-level <em>Classes</em>, simplifying the visualization of complex event structures.
         By selecting attributes for aggregation, users can generate a <strong>Class Graph</strong>, where related entities are grouped accordingly.
         </td>
     </tr>
     <tr>
-        <td> <img src="./img/filter.png" alt="Filter Graph" width="400" /> </td>
+        <td> <img src="./img/filter.png" alt="Filter Graph" width="2400" /> </td>
         <td> <strong>Filter Graph</strong><br> 
         To enhance analysis capabilities, SOUP offers a variety of filtering options inspired by traditional process mining techniques.
         Users can refine the EKG by applying filters based on:
